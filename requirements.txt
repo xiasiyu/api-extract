@@ -1,0 +1,16 @@
+# Standalone Java Controller Collector Dependencies
+# 独立Java Controller收集器依赖
+
+# Java代码解析库
+javalang>=0.13.0
+
+# Python标准库依赖（无需额外安装）
+# - json: Python内置模块
+# - os: Python内置模块  
+# - re: Python内置模块
+# - typing: Python 3.5+内置
+# - dataclasses: Python 3.7+内置
+# - argparse: Python内置模块
+# - sys: Python内置模块
+# - tempfile: Python内置模块
+# - shutil: Python内置模块
